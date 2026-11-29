@@ -16,7 +16,7 @@
 
 | 字体 | 适用场景 | 下载 |
 | --- | --- | --- |
-| 永乐 简体常用版 | 中文标题、正文与中英数字混排。**v1.2.4**，完整覆盖《通用规范汉字表》**一级 3,500 + 二级 3,000 + 三级 1,605 全部 8,105 个国标规范汉字**（另含 23 个古籍增补字，总计 8,128 汉字，含 196 个 Unicode SMP 扩展区汉字）及 164 个书刊级标点、拉丁字母、数字与楔形汉语拼音，全库 **8,292** 码位。 | [简体常用版 ZIP（v1.2.4）](https://github.com/manibookmark/Yongle/releases/download/v1.2.4/Yongle-SCCommon-v1.2.4.zip) |
+| 永乐 简体常用版 | 中文标题、正文与中英数字混排。**v1.2.4**，完整覆盖《通用规范汉字表》**一级 3,500 + 二级 3,000 + 三级 1,605 全部 8,105 个国标规范汉字**（另含 23 个古籍增补字，总计 8,128 汉字，含 196 个 Unicode SMP 扩展区汉字）及 164 个书刊级标点、拉丁字母、数字与楔形汉语拼音，全库 **8,292** 码位。 | [简体常用版 ZIP（v1.2.4）](https://github.com/manibookmark/Yongle/releases/download/v1.2.4/Yongle-SCCommon-v1.2.4.zip)<br>[夸克网盘（国内直下，固定链接持续更新）](https://pan.quark.cn/s/29d98b90ee01) |
 | Yongle Latin | 英文标题。覆盖 99 个字符，包括 A–Z、a–z、数字、空格和常用标点。 | [英文版 ZIP](https://github.com/manibookmark/Yongle/releases/download/latin-v1.0.0/Yongle-Latin-v1.0.0.zip) |
 
 解压后安装 TTF，在软件的字体列表里选择对应名称即可。
