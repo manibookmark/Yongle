@@ -1,4 +1,5 @@
 const edition = document.querySelector("#edition");
+const weightSelect = document.querySelector("#weight");
 const copy = document.querySelector("#copy");
 const size = document.querySelector("#size");
 const preview = document.querySelector("#preview");
@@ -10,7 +11,7 @@ const editions = {
   sc: {
     family: "Yongle Web SC",
     lang: "zh-CN",
-    samples: ["永乐大典", "大明藏书", "中国古典", "山水之间", "凿壁借光，直道而行。", "奋笔疾书", "水泵试运行", "神采飞扬", "“永乐” Yongle 2026", "中英混排：3,500 汉字 + 132 符号！"],
+    samples: ["永乐大典", "同一个局域网，电脑就在邻桌。", "大明永乐年间，集天下典籍于一编", "落霞与孤鹜齐飞，秋水共长天一色", "山水之间", "凿壁借光，直道而行。", "“永乐” Yongle 2026"],
   },
   latin: {
     family: "Yongle Web Latin",
@@ -31,19 +32,22 @@ function updateSize() {
 async function updatePreview() {
   const id = ++updateId;
   const key = edition.value;
+  const wght = key === "sc" && weightSelect ? weightSelect.value : "400";
+  const cacheKey = key + ":" + wght;
   const current = editions[key];
   preview.dataset.edition = key;
+  preview.style.fontWeight = wght;
   preview.lang = current.lang;
   preview.textContent = copy.value;
   status.textContent = "正在加载字体…";
-  if (!loaded.has(key)) {
-    const request = document.fonts.load('36px "' + current.family + '"', current.samples[0])
+  if (!loaded.has(cacheKey)) {
+    const request = document.fonts.load(wght + ' 36px "' + current.family + '"', current.samples[0])
       .then(faces => faces.some(face => face.status === "loaded"))
       .catch(() => false);
-    loaded.set(key, request);
+    loaded.set(cacheKey, request);
   }
-  if (!(await loaded.get(key))) {
-    loaded.delete(key);
+  if (!(await loaded.get(cacheKey))) {
+    loaded.delete(cacheKey);
     if (id === updateId) status.textContent = "字体加载失败，请刷新页面重试。";
     return;
   }
@@ -72,6 +76,9 @@ function updateEdition() {
 }
 
 edition.addEventListener("change", updateEdition);
+if (weightSelect) {
+  weightSelect.addEventListener("change", updatePreview);
+}
 copy.addEventListener("input", () => {
   custom = true;
   updatePreview();
