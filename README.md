@@ -11,17 +11,23 @@
 - **[打开永乐字体官方网站（yl.zj-ai.cn）](https://yl.zj-ai.cn/)**：支持现代横排与明代朱丝栏竖排在线试排、单字真实矢量轮廓解构、8,292 码位实时缺字检索与全版本下载。
 - **[GitHub Pages 轻量化试排页](https://manibookmark.github.io/Yongle/)**：快速输入中文、英文、数字与标点实时预览。
 
-![永乐简体常用版 v2.1.1 四字重家族实机渲染样张](docs/specimens/chinese.png)
+![永乐简体常用版 v2.1.2 四字重家族实机渲染样张](docs/specimens/chinese.png)
 
 ## 下载与安装
 
 | 字体 / 版本 | 适用场景与说明 | 下载 |
 | --- | --- | --- |
-| **永乐 简体常用版 v2.1.1 四字重家族（推荐最新）** | **原生四字重家族（Light 300 / Regular 400 / Medium 500 / Bold 700）全量上线**。4 个字重均完整覆盖《通用规范汉字表》**一级 3,500 + 二级 3,000 + 三级 1,605 全部 8,105 个国标规范汉字**（另含 23 个古籍专字，总计 8,128 汉字，含 196 个 Unicode SMP 扩展区汉字）及 164 个随字重匹配的书刊标点、拉丁字母、数字与楔形汉语拼音，全库 **8,292** 码位，并内置 **16 带 `128×128` 聚类 OpenType `GPOS kern` 智能字偶距**与全库自适应笔宽均衡。 | [桌面四字重 TTF ZIP（v2.1.1）](https://github.com/manibookmark/Yongle/releases/download/v2.1.1/Yongle-SCCommon-v2.1.1.zip)<br>[网页四字重 WOFF2 ZIP（v2.1.1）](https://github.com/manibookmark/Yongle/releases/download/v2.1.1/Yongle-SCCommon-v2.1.1-WOFF2.zip)<br>[夸克网盘（国内直下，固定链接持续更新，含历史版本/子目录）](https://pan.quark.cn/s/29d98b90ee01) |
+| **永乐 简体常用版 v2.1.2 四字重家族（推荐最新）** | **原生四字重家族（Light 300 / Regular 400 / Medium 500 / Bold 700）全库双向笔宽均衡版**。4 个字重均完整覆盖《通用规范汉字表》**一级 3,500 + 二级 3,000 + 三级 1,605 全部 8,105 个国标规范汉字**（另含 23 个古籍专字，总计 8,128 汉字，含 196 个 Unicode SMP 扩展区汉字）及 164 个随字重匹配的书刊标点、拉丁字母、数字与楔形汉语拼音，全库 **8,292** 码位，并内置 **16 带 `128×128` 聚类 OpenType `GPOS kern` 智能字偶距**、`gasp` 屏显表与全库双向笔宽均衡。 | [桌面四字重 TTF ZIP（v2.1.2）](https://github.com/manibookmark/Yongle/releases/download/v2.1.2/Yongle-SCCommon-v2.1.2.zip)<br>[网页四字重 WOFF2 ZIP（v2.1.2）](https://github.com/manibookmark/Yongle/releases/download/v2.1.2/Yongle-SCCommon-v2.1.2-WOFF2.zip)<br>[夸克网盘（国内直下，固定链接持续更新，含历史版本/子目录）](https://pan.quark.cn/s/29d98b90ee01) |
 | **历史单字重版本留存（v2.0.0 / v1.2.5 等）** | 如需单字重精简包（`v2.0.0` V2 初始版）或前期偏丰润楷意风格（`v1.2.5` 经典 V1 楷意收官版），均可从 GitHub Releases 或夸克网盘内 `历史版本/` 子目录独立下载。 | [v2.0.0 单字重 ZIP](https://github.com/manibookmark/Yongle/releases/download/v2.0.0/Yongle-SCCommon-v2.0.0.zip) · [v1.2.5 经典 V1 ZIP](https://github.com/manibookmark/Yongle/releases/download/v1.2.5/Yongle-SCCommon-v1.2.5.zip)<br>[GitHub 全部历史版本归档](https://github.com/manibookmark/Yongle/releases) |
 | Yongle Latin | 英文标题。覆盖 99 个字符，包括 A–Z、a–z、数字、空格和常用标点。 | [英文版 ZIP](https://github.com/manibookmark/Yongle/releases/download/latin-v1.0.0/Yongle-Latin-v1.0.0.zip) |
 
 解压后全选 4 个 TTF 文件安装，在 Word、Photoshop、Figma、剪映或网页 CSS `font-weight: 300/400/500/700` 中自动聚合为同一「永乐 简体常用版 / Yongle SC Common」家族。
+
+### v2.1.2 主要更新（全家族双向笔宽均衡 + 清晰拉开四档字重阶梯）
+
+- **全四档字重落地双向平滑 SDF 自适应笔宽均衡**：主动收束 `旧 / 以 / 四 / 十 / 口 / 门` 等少笔字偏肥倾向，同时温和扶壮偏细多笔字并保护全部内白通透；300 字全库抽样笔宽离散度（CV）整体减半（`Regular 400` `11.1% → 4.7%`、`Light 300` `9.4% → 5.4%`、`Bold 700` `9.5% → 6.4%`），连续排文灰度沉稳如一；
+- **重新标定四档字重视觉阶梯（近 1.9 倍视觉跨度）**：`Light 300`（`40.3u / 16.6%`）→ `Regular 400`（`49.7u / 22.1%`）→ `Medium 500`（`59.5u / 25.1%`）→ `Bold 700`（`69.2u / 30.6%`），每档步进清晰可辨，彻底消除此前中等体与粗体过于接近的问题；
+- **轮廓更精简、全家族刷新 GPOS 字偶距与 `gasp` 屏显表**：四款字库均节点精简至 `380–402`，桌面 TTF 仅 `9.08–9.54 MB`，WOFF2 仅 `4.50–4.72 MB`，全部通过 0 退化轮廓、0 超宽溢出与 `24 / 48 / 96px` 全码位零空白实机检验。
 
 ### v2.1.1 主要更新（全量四字重家族 + 笔宽均衡 + 16 带智能字偶距）
 
