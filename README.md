@@ -1,27 +1,35 @@
 # 永乐 · Yongle
 
-**永乐**是一款基于明代公版《永乐大典》留存抄本笔意打造、免费开源可商用的简体中文字体（SIL OFL 1.1 协议）。
+**永乐**是一款基于明代公版《永乐大典》留存抄本笔意打造、免费开源可商用的全简繁中文字体（SIL OFL 1.1 协议）。
 
-简体常用版保留明初官修台阁体的横细竖粗、微扛肩与圆润折肩顿笔，同时针对现代简体字结构、连续横排阅读与中英数字混排做了系统性字重与基线校准。本仓库同时开源了造字过程中提炼的通用 AI 中文字体设计 Skill **`cjk-ai-font-design`**（MIT 协议），方便大家借助自己的 AI Agent 打造属于自己的中文字体。
+**v2.5.0** 四字重全简繁家族完整覆盖 **GBK 基本区全部 20,902 汉字**（100% 涵盖《通用规范汉字表》8,105 简体 + 100% 涵盖 Big5 13,051 繁体）及古籍扩展字与配套字符，全库 **21,358 码位**；保留明初官修台阁体的横细竖粗、微扛肩与圆润折肩顿笔，并经全四字重闭环光学匀灰与 8 项严苛质量闸门全绿验收。本仓库同时开源了造字过程中提炼的通用 AI 中文字体设计 Skill **`cjk-ai-font-design`**（MIT 协议），方便大家借助自己的 AI Agent 打造属于自己的中文字体。
 
 > 字体目前仍在持续打磨完善中，如果你在使用或在线试排时发现任何错字、字形瑕疵或中英标点排版问题，欢迎随时提 [Issue](https://github.com/manibookmark/Yongle/issues) 反馈！
 
 ## 在线试排
 
-- **[打开永乐字体官方网站（yl.zj-ai.cn）](https://yl.zj-ai.cn/)**：支持现代横排与明代朱丝栏竖排在线试排、单字真实矢量轮廓解构、8,292 码位实时缺字检索与全版本下载。
-- **[GitHub Pages 轻量化试排页](https://manibookmark.github.io/Yongle/)**：快速输入中文、英文、数字与标点实时预览。
+- **[打开永乐字体官方网站（yl.zj-ai.cn）](https://yl.zj-ai.cn/)**：支持现代横排与明代朱丝栏竖排在线试排、四字重同屏对比、单字真实矢量轮廓解构、21,358 码位简繁实时缺字检索与全版本下载。
+- **[GitHub Pages 轻量化试排页](https://manibookmark.github.io/Yongle/)**：快速输入简繁中文、英文、数字与标点实时预览。
 
-![永乐简体常用版 v2.2.0 四字重家族实机渲染样张](docs/specimens/chinese.png)
+![永乐字体 v2.5.0 全简繁四字重家族实机渲染样张](docs/specimens/chinese.png)
 
 ## 下载与安装
 
 | 字体 / 版本 | 适用场景与说明 | 下载 |
 | --- | --- | --- |
-| **永乐 简体常用版 v2.2.0 四字重家族（推荐最新）** | **字体厂级光学排版重构与同源原生四字重家族（Light 300 / Regular 400 / Medium 500 / Bold 700）**。4 个字重均完整覆盖《通用规范汉字表》**一级 3,500 + 二级 3,000 + 三级 1,605 全部 8,105 个国标规范汉字**（另含 23 个古籍专字，总计 8,128 汉字，含 196 个 Unicode SMP 扩展区汉字）及 164 个配套书刊标点、拉丁字母、数字与楔形汉语拼音，全库 **8,292** 码位。回归标准 `1000u` 汉字等宽方阵、83% 黄金字面与实框视错觉缩框，内置 OpenType `kern` + W3C `chws` 标点挤压、全库极值点补齐（`Add Extrema`）与标准 `gasp` 屏显表。 | [桌面四字重 TTF ZIP（v2.2.0）](https://github.com/manibookmark/Yongle/releases/download/v2.2.0/Yongle-SCCommon-v2.2.0.zip)<br>[网页四字重 WOFF2 ZIP（v2.2.0）](https://github.com/manibookmark/Yongle/releases/download/v2.2.0/Yongle-SCCommon-v2.2.0-WOFF2.zip)<br>[夸克网盘（国内直下，固定链接持续更新，含历史版本/子目录）](https://pan.quark.cn/s/29d98b90ee01) |
-| **历史单字重版本留存（v2.0.0 / v1.2.5 等）** | 如需单字重精简包（`v2.0.0` V2 初始版）或前期偏丰润楷意风格（`v1.2.5` 经典 V1 楷意收官版），均可从 GitHub Releases 或夸克网盘内 `历史版本/` 子目录独立下载。 | [v2.0.0 单字重 ZIP](https://github.com/manibookmark/Yongle/releases/download/v2.0.0/Yongle-SCCommon-v2.0.0.zip) · [v1.2.5 经典 V1 ZIP](https://github.com/manibookmark/Yongle/releases/download/v1.2.5/Yongle-SCCommon-v1.2.5.zip)<br>[GitHub 全部历史版本归档](https://github.com/manibookmark/Yongle/releases) |
+| **永乐 简体常用版 v2.5.0 全简繁四字重家族（推荐最新）** | **全简繁 GBK 20,902 + Big5 13,051 大满贯 + 全四字重闭环光学匀灰版（Light 300 / Regular 400 / Medium 500 / Bold 700）**。4 个字重均扩充至 **21,358 码位**（较 `v2.2.0` 跃升 2.58 倍），100% 覆盖《通用规范汉字表》**8,105 简体**、**Big5 13,051 繁体**、**GBK 基本区全部 20,902 汉字**，另含 80 个 BMP 古籍字、198 个 Unicode SMP 辅助平面扩展字（共 21,180 汉字）与 178 个配套书刊标点、拉丁、数字、圆圈序号与楔形拼音。全库 20,902 汉字光学灰度波动压至 `5.9%–6.0%`，数字西文 3.8× 护横齐平，Voronoi v2 根治历史假粗体与高密黑团，通过 8 项发版前强制质量闸门全绿验收。 | [桌面四字重 TTF ZIP（v2.5.0 · 70.42 MB）](https://github.com/manibookmark/Yongle/releases/download/v2.5.0/Yongle-SCCommon-v2.5.0.zip)<br>[网页四字重 WOFF2 ZIP（v2.5.0 · 58.57 MB）](https://github.com/manibookmark/Yongle/releases/download/v2.5.0/Yongle-SCCommon-v2.5.0-WOFF2.zip)<br>[夸克网盘（国内直下，固定链接持续更新，含历史版本/子目录）](https://pan.quark.cn/s/29d98b90ee01) |
+| **历史轻量/单字重版本留存（v2.2.0 / v2.0.0 / v1.2.5 等）** | 如需 `8,292` 码位轻量简体四字重包（`v2.2.0`）、单字重精简包（`v2.0.0`）或前期偏丰润楷意风格（`v1.2.5` 经典 V1 楷意收官版），均可从 GitHub Releases 或夸克网盘内 `历史版本/` 子目录独立下载。 | [v2.2.0 轻量四字重 ZIP](https://github.com/manibookmark/Yongle/releases/download/v2.2.0/Yongle-SCCommon-v2.2.0.zip) · [v2.0.0 单字重 ZIP](https://github.com/manibookmark/Yongle/releases/download/v2.0.0/Yongle-SCCommon-v2.0.0.zip) · [v1.2.5 经典 V1 ZIP](https://github.com/manibookmark/Yongle/releases/download/v1.2.5/Yongle-SCCommon-v1.2.5.zip)<br>[GitHub 全部历史版本归档](https://github.com/manibookmark/Yongle/releases) |
 | Yongle Latin | 英文标题。覆盖 99 个字符，包括 A–Z、a–z、数字、空格和常用标点。 | [英文版 ZIP](https://github.com/manibookmark/Yongle/releases/download/latin-v1.0.0/Yongle-Latin-v1.0.0.zip) |
 
 解压后全选 4 个 TTF 文件安装，在 Word、Photoshop、Figma、剪映或网页 CSS `font-weight: 300/400/500/700` 中自动聚合为同一「永乐 简体常用版 / Yongle SC Common」家族。
+
+### v2.5.0 主要更新（全简繁 GBK 20,902 汉字大满贯 + 全四字重闭环光学匀灰 + 8 项质量闸门全绿）
+
+- **全简繁 GBK 20,902 + Big5 13,051 100% 覆盖（21,358 码位 × 4 字重）**：通过 795 批次纯开源路线新增 12,695 个简繁/异体/古籍汉字并完成两轮结构审计与 409 字定向精修，全面支持简体中文、繁体中文（台港出版与古籍原录）及 198 个 Unicode SMP 辅助平面扩展字（共 `21,180` 汉字 + `178` 配套符号）；
+- **全四字重闭环光学匀灰引擎（治愈正文浓淡不一）**：在定框字形上执行「Blum 局部粗干软封顶 + 7 步连续闭环二分（联合监控有效笔宽与低通阅读灰度 `blur90`）」，全库 20,902 汉字光学灰度波动压至 `Light 7.5%` / `Regular 6.0%` / `Medium 5.9%` / `Bold 6.0%`（同笔画档抖动 `4.1%–5.0%`）；
+- **178 伴生符号 3.8× 护横保真对齐（消除数字偏黑突兀）**：以 `sampling=(3.8, 1.0)` 竖向高权重护横算法与基线/顶线/轮廓硬锁，将 `0–9` 数字、`A–Z / a–z` 拉丁字母、25 楔形拼音与标点精准收至汉字的 `1.13×–1.25×` 黄金灰度，零基线漂移且完整保护方括号 `[ ] ［ ］` 与衬线 `i / l / 4 / !`；
+- **`Voronoi v2` 根治历史「假 Medium / 假 Bold」与 15 个高密 Bold 黑团**：间隙墙精度由 `6px` 升至 `3px`（`jump=9`）并加全内孔核永锁与 `<14px` 擦边微针孔清理，全库假粗体由 `10.1%` 降至 `0.01%`（SMP 与 62 英数单调性异常 = 0），并打开 `𨏻 / 鼉 / 疊 / 矖` 等全部 15 个高密粗体黑团；
+- **原笔意精修、325 宽字顶线恢复与 8 项 `--strict` 质量闸门全绿**：保留原版明代台阁 `B001`「山 / 工 / 旧 / 以」笔意并校准顶线，系统修复 325 个历史 `w=862` 压扁宽字（含繁体 `殺 / 緞 / 證 / 謎` 等）；四款全简繁字库（TTF `29.44–33.94 MB`，WOFF2 `14.02–15.78 MB`）全部通过项目常驻 8 项强制质量闸门（`audit_font_family_gate.py --strict`）与 `24/48/96px` 全库 `85,424` 字形零空白实机验收。
 
 ### v2.2.0 主要更新（字体厂级光学排版重构 + 同源四字重明刻精修）
 
